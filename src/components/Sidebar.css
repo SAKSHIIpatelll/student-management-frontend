@@ -1,0 +1,50 @@
+
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: #172033;
+  color: white;
+  padding: 25px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  font-size: 25px;
+  margin-bottom: 40px;
+}
+
+.logo span {
+  color: #60a5fa;
+}
+
+.menu-title {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-item {
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.menu-item:hover,
+.menu-item.active {
+  background: #334155;
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  color: #94a3b8;
+  font-size: 13px;
+}
