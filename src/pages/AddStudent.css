@@ -8,11 +8,12 @@
 }
 
 .add-student-card {
-  background: white;
-  padding: 30px;
-  border-radius: 14px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
   max-width: 850px;
-  box-shadow: 0 3px 15px rgba(15, 23, 42, 0.05);
+  border: 1px solid #edf0f5;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
 }
 
 .form-card-header {
@@ -20,13 +21,13 @@
   justify-content: space-between;
   align-items: center;
   padding-bottom: 22px;
-  margin-bottom: 25px;
+  margin-bottom: 28px;
   border-bottom: 1px solid #edf0f5;
 }
 
 .form-card-header h2 {
   color: #172033;
-  font-size: 20px;
+  font-size: 21px;
   margin-bottom: 7px;
 }
 
@@ -36,10 +37,10 @@
 }
 
 .form-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  background: #dbeafe;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: #eff6ff;
   color: #2563eb;
   display: flex;
   justify-content: center;
@@ -50,12 +51,13 @@
 .form-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
+  gap: 24px;
 }
 
 .form-group {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .form-group label {
@@ -65,67 +67,102 @@
   font-size: 13px;
 }
 
-.form-group input {
+.form-group input,
+.form-group select {
+  width: 100%;
+  box-sizing: border-box;
   padding: 13px 14px;
   border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border-radius: 9px;
   font-size: 13px;
   outline: none;
   background: #f8fafc;
-  transition: 0.2s;
+  color: #334155;
+  transition: all 0.2s ease;
 }
 
-.form-group input:focus {
+.form-group select {
+  cursor: pointer;
+}
+
+.form-group input:focus,
+.form-group select:focus {
   border-color: #3b82f6;
-  background: white;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.10);
 }
 
 .form-group input::placeholder {
   color: #a0aec0;
 }
 
+.form-group input:disabled,
+.form-group select:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.form-group select option {
+  color: #334155;
+  background: #ffffff;
+}
+
+.course-error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.form-group small {
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
 .add-form-actions {
   display: flex;
   justify-content: flex-end;
   gap: 12px;
-  margin-top: 30px;
-  padding-top: 22px;
+  margin-top: 32px;
+  padding-top: 24px;
   border-top: 1px solid #edf0f5;
 }
 
 .back-btn,
 .save-btn {
-  padding: 12px 20px;
+  padding: 12px 22px;
   border: none;
-  border-radius: 8px;
+  border-radius: 9px;
   cursor: pointer;
   font-weight: 600;
   font-size: 13px;
-  transition: 0.2s;
+  transition: all 0.2s ease;
 }
 
 .back-btn {
-  background: #e2e8f0;
+  background: #f1f5f9;
   color: #334155;
 }
 
 .back-btn:hover {
-  background: #cbd5e1;
+  background: #e2e8f0;
 }
 
 .save-btn {
   background: #2563eb;
-  color: white;
+  color: #ffffff;
+  box-shadow: 0 3px 8px rgba(37, 99, 235, 0.18);
 }
 
 .save-btn:hover {
   background: #1d4ed8;
+  transform: translateY(-1px);
 }
 
 .save-btn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
+  transform: none;
 }
 
 .form-loading {
@@ -140,5 +177,14 @@
 
   .add-student-card {
     padding: 20px;
+  }
+
+  .add-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .back-btn,
+  .save-btn {
+    width: 100%;
   }
 }

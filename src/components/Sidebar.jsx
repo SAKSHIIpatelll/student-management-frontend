@@ -18,7 +18,7 @@ function Sidebar() {
           Dashboard
         </NavLink>
 
-        <NavLink to="/students" className="menu-item">
+        <NavLink to="/students" end className="menu-item">
           All Students
         </NavLink>
 
